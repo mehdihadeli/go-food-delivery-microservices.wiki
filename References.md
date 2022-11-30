@@ -1,0 +1,34 @@
+- [enocom/gopher-reading-list](https://github.com/enocom/gopher-reading-list)
+- [bxcodec/go-clean-arch](https://github.com/bxcodec/go-clean-arch)
+- [Creatly/creatly-backend](https://github.com/Creatly/creatly-backend)
+- [evrone/go-clean-template](https://github.com/evrone/go-clean-template)
+- [ThreeDotsLabs/wild-workouts-go-ddd-example](https://github.com/ThreeDotsLabs/wild-workouts-go-ddd-example) ⭐⭐
+- [eyazici90/go-ddd](https://github.com/eyazici90/go-ddd) - ⭐⭐
+- [AleksK1NG/Go-Clean-Architecture-REST-API](https://github.com/AleksK1NG/Go-Clean-Architecture-REST-API)
+- [AleksK1NG/Go-EventSourcing-CQRS](https://github.com/AleksK1NG/Go-EventSourcing-CQRS) - ⭐⭐⭐
+- [AleksK1NG/Go-CQRS-Kafka-gRPC-Microservices](https://github.com/AleksK1NG/Go-CQRS-Kafka-gRPC-Microservices) - ⭐⭐⭐
+- [vardius/go-api-boilerplate](https://github.com/vardius/go-api-boilerplate)
+- [go-kratos/beer-shop](https://github.com/go-kratos/beer-shop)
+- [tinrab/spidey](https://github.com/tinrab/spidey)
+- [sagikazarmark/modern-go-application](https://github.com/sagikazarmark/modern-go-application)
+- [AkbaraliShaikh/denti](https://github.com/AkbaraliShaikh/denti)
+- [herusdianto/gorm_crud_example/](https://github.com/herusdianto/gorm_crud_example/)
+- [omrfrkazt/golang-generic-repository-pattern](https://github.com/omrfrkazt/golang-generic-repository-pattern)
+- [create-go-app/fiber-go-template](https://github.com/create-go-app/fiber-go-template)
+- [koddr/tutorial-go-fiber-rest-api](https://github.com/koddr/tutorial-go-fiber-rest-api) 
+- [ixre/go2o](https://github.com/ixre/go2o)
+- [vardius/go-api-boilerplate](https://github.com/vardius/go-api-boilerplate) - ⭐⭐⭐
+- [AleksK1NG/Go-CQRS-EventSourcing-Microservice](https://github.com/AleksK1NG/Go-CQRS-EventSourcing-Microservice) - ⭐⭐⭐
+- [AleksK1NG/Go-Elasticsearch-RabbitMQ](https://github.com/AleksK1NG/Go-Elasticsearch-RabbitMQ) - ⭐⭐
+- [rafael-piovesan/go-rocket-ride](https://github.com/rafael-piovesan/go-rocket-ride) - ⭐⭐⭐
+- [bozd4g/poc/testcontainer](https://github.com/bozd4g/poc/tree/master/testcontainer) - ⭐⭐⭐
+- [daopmdean/todoapp-backend](https://github.com/daopmdean/todoapp-backend) - ⭐⭐
+- [jfeng45/servicetmpl](https://github.com/jfeng45/servicetmpl) - ⭐⭐
+- [jfeng45/order](https://github.com/jfeng45/order) - ⭐⭐
+- [wesionaryTEAM/go_clean_architecture](https://github.com/wesionaryTEAM/go_clean_architecture) - ⭐⭐
+- [dipeshdulal/clean-gin](https://github.com/dipeshdulal/clean-gin) - ⭐⭐
+- [RealLiuSha/echo-admin](https://github.com/RealLiuSha/echo-admin) - ⭐⭐
+- [EventStore/training-advanced-go](https://github.com/EventStore/training-advanced-go) - ⭐⭐
+- [MaksimDzhangirov/practicalDDD](https://github.com/MaksimDzhangirov/practicalDDD) - ⭐⭐⭐
+- [thangchung/go-coffeeshop](https://github.com/thangchung/go-coffeeshop) - ⭐
+- [CodelyTV/go-hexagonal_http_api-course](https://github.com/CodelyTV/go-hexagonal_http_api-course) - ⭐⭐
