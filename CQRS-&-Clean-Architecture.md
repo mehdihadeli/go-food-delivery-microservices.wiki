@@ -1,5 +1,3 @@
-- [andrewwebber/cqrs](https://github.com/andrewwebber/cqrs) - cqrs framework in go
-- [eyazici90/go-mediator](https://github.com/eyazici90/go-mediator) - Simple mediator implementation in go
 - [Introducing Clean Architecture by refactoring a Go project](https://threedots.tech/post/introducing-clean-architecture/)
 - [Introducing basic CQRS by refactoring a Go project](https://threedots.tech/post/basic-cqrs-in-go/)
 - [Go EventSourcing and CQRS microservice using EventStoreDB](https://dev.to/aleksk1ng/go-eventsourcing-and-cqrs-microservice-using-eventstoredb-5djo)
@@ -7,3 +5,6 @@
 - [Go EventSourcing and CQRS microservice using EventStoreDB ](https://dev.to/aleksk1ng/go-eventsourcing-and-cqrs-microservice-using-eventstoredb-5djo)
 - [Go, NATS, gRPC and PostgreSQL clean architecture microservice with monitoring and tracing](https://dev.to/aleksk1ng/go-nats-grpc-and-postgresql-clean-architecture-microservice-with-monitoring-and-tracing-2kka)
 - [Build a RESTful API on Go: Fiber, PostgreSQL, JWT and Swagger docs in isolated Docker containers](https://dev.to/koddr/build-a-restful-api-on-go-fiber-postgresql-jwt-and-swagger-docs-in-isolated-docker-containers-475j)
+- [wesionaryTEAM/go_clean_architecture](https://github.com/wesionaryTEAM/go_clean_architecture)
+- [dipeshdulal/clean-gin](https://github.com/dipeshdulal/clean-gin) 
+- [RealLiuSha/echo-admin](https://github.com/RealLiuSha/echo-admin)
