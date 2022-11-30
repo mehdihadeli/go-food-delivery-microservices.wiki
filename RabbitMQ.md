@@ -1,0 +1,3 @@
+- [using the Go RabbitMQ client](https://www.rabbitmq.com/tutorials/tutorial-one-go.html)
+- [rabbitmq/rabbitmq-tutorials/](https://github.com/rabbitmq/rabbitmq-tutorials/)
+- [thumperq/thumperq](https://github.com/thumperq/thumperq)
