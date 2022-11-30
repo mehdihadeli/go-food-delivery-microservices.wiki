@@ -1,0 +1,3 @@
+- [Learning Go’s Concurrency Through Illustrations](https://medium.com/@trevor4e/learning-gos-concurrency-through-illustrations-8c4aff603b3)
+- [Concurrency Patterns in Go](https://dev.to/karankumarshreds/concurrency-patterns-in-go-3jfc)
+- [Goroutines Under The Hood](https://osmh.dev/posts/goroutines-under-the-hood)
