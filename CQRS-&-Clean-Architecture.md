@@ -8,3 +8,4 @@
 - [wesionaryTEAM/go_clean_architecture](https://github.com/wesionaryTEAM/go_clean_architecture)
 - [dipeshdulal/clean-gin](https://github.com/dipeshdulal/clean-gin) 
 - [RealLiuSha/echo-admin](https://github.com/RealLiuSha/echo-admin)
+- [MaksimDzhangirov/practicalDDD](https://github.com/MaksimDzhangirov/practicalDDD)
