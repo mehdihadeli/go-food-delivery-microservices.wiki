@@ -1,0 +1,7 @@
+- [Combining DDD, CQRS, and Clean Architecture by refactoring a Go project](https://threedots.tech/post/ddd-cqrs-clean-architecture-combined/)
+- [Practical DDD in Golang: Aggregate](https://levelup.gitconnected.com/practical-ddd-in-golang-aggregate-de13f561e629)
+- [Modern Business Software In Go](https://threedots.tech/series/modern-business-software-in-go/)
+- [Introduction to DDD Lite: When microservices in Go are not enough](https://threedots.tech/post/ddd-lite-in-go-introduction/)
+- [eyazici90/go-ddd](https://github.com/eyazici90/go-ddd)
+- [vardius/go-api-boilerplate](https://github.com/vardius/go-api-boilerplate)
+- [CodelyTV/go-hexagonal_http_api-course](https://github.com/CodelyTV/go-hexagonal_http_api-course)
