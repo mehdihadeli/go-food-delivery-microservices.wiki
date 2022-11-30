@@ -1,0 +1,5 @@
+- [Load Testing Your API with Swagger/OpenAPI and k6](https://k6.io/blog/load-testing-your-api-with-swagger-openapi-and-k6/)
+- [API load testing](https://k6.io/docs/testing-guides/api-load-testing/)
+- [Testing REST API using K6](https://craftbakery.dev/testing-rest-api-using-k6/)
+- [apideck-libraries/postman-to-k6](https://github.com/apideck-libraries/postman-to-k6) - Converts Postman collections to k6 script code
+- [OpenAPITools/openapi-generator-cli](https://github.com/OpenAPITools/openapi-generator-cli)
