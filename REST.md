@@ -1,0 +1,4 @@
+- [Build a REST API with Go - For Beginners](https://dev.to/karanpratapsingh/build-a-rest-api-with-go-for-beginners-3gp)
+- [Developing a RESTful API with Go](https://dev.to/kevwan/developing-a-restful-api-with-go-3jo5)
+- [Best practices on developing monolithic services in Go](https://dev.to/kevwan/best-practices-on-developing-monolithic-services-in-go-3c95)
+- [Build a RESTful API on Go: Fiber, PostgreSQL, JWT and Swagger docs in isolated Docker containers](https://dev.to/koddr/build-a-restful-api-on-go-fiber-postgresql-jwt-and-swagger-docs-in-isolated-docker-containers-475j)
