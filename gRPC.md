@@ -1,0 +1,2 @@
+- [Quick start gRPC in Go](https://grpc.io/docs/languages/go/quickstart/)
+- [Protocol Buffers and GRPC in Go](https://dev.to/karankumarshreds/protocol-buffers-and-grpc-in-go-3eil)
