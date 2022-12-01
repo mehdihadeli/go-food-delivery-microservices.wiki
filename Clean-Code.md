@@ -1,1 +1,0 @@
-- [https://github.com/Pungyeon/clean-go-article](https://github.com/Pungyeon/clean-go-article)
