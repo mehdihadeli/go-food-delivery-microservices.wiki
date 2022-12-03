@@ -1,4 +1,6 @@
+- [Back to basics: Writing an application using Go and PostgreSQL](https://henvic.dev/posts/go-postgres/)
 - [https://github.com/henvic/pgxtutorial](https://github.com/henvic/pgxtutorial)
+- [https://github.com/Masterminds/squirrel](https://github.com/Masterminds/squirrel)
 - [Aiven for PostgreSQL® for your Go application](https://aiven.io/blog/aiven-for-postgresql-for-your-go-application)
 - [github.com/uptrace/bun](github.com/uptrace/bun)
 - [https://github.com/rafael-piovesan/go-rocket-ride](https://github.com/rafael-piovesan/go-rocket-ride)
