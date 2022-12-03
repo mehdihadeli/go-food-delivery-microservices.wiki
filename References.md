@@ -32,3 +32,4 @@
 - [MaksimDzhangirov/practicalDDD](https://github.com/MaksimDzhangirov/practicalDDD) - ⭐⭐⭐
 - [thangchung/go-coffeeshop](https://github.com/thangchung/go-coffeeshop) - ⭐
 - [CodelyTV/go-hexagonal_http_api-course](https://github.com/CodelyTV/go-hexagonal_http_api-course) - ⭐⭐
+- [AntonStoeckl/go-iddd](https://github.com/AntonStoeckl/go-iddd) - ⭐⭐
