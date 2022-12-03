@@ -2,3 +2,4 @@
 - [rafael-piovesan/go-rocket-ride](https://github.com/rafael-piovesan/go-rocket-ride) 
 - [daopmdean/todoapp-backend](https://github.com/daopmdean/todoapp-backend)
 - [Go (Golang): Testing tools & tips to step up your game](https://blog.devgenius.io/go-golang-testing-tools-tips-to-step-up-your-game-4ed165a5b3b5)
+- [Go Integration Tests using Testcontainers](https://dev.to/remast/go-integration-tests-using-testcontainers-9o5)
