@@ -5,4 +5,6 @@
 - [github.com/uptrace/bun](https://github.com/uptrace/bun)
 - [https://github.com/rafael-piovesan/go-rocket-ride](https://github.com/rafael-piovesan/go-rocket-ride)
 - [Go (Golang): Clean Architecture & Repositories vs Transactions](https://medium.com/@rubens.piovesan/go-golang-clean-architecture-repositories-vs-transactions-9b3b7c953463)
-- [Go (Golang): Unit of Work and Generics](https://blog.devgenius.io/go-golang-unit-of-work-and-generics-5e9fb00ec996)
+- [MICROSERVICES IN GO: ACCESSING POSTGRESQL (PART 1) - PLAIN SQL](https://mariocarrion.com/2021/02/05/tips-building-microservices-in-go-golang-databases-postgresql-part1.html)
+- [MICROSERVICES IN GO: ACCESSING POSTGRESQL (PART 3) - STATEMENTS BUILDER AND CODE GENERATORS](https://mariocarrion.com/2021/02/23/tips-building-microservices-in-go-golang-databases-postgresql-sqlc-squirrel.html)
+- [MICROSERVICES IN GO: ACCESSING POSTGRESQL (PART 4) - PUTTING IT ALL TOGETHER](https://mariocarrion.com/2021/03/02/tips-building-microservices-in-go-golang-databases-postgresql-conclusion.html)
