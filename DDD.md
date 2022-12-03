@@ -12,3 +12,4 @@
 - [CodelyTV/go-hexagonal_http_api-course](https://github.com/CodelyTV/go-hexagonal_http_api-course)
 - [MaksimDzhangirov/practicalDDD](https://github.com/MaksimDzhangirov/practicalDDD)
 - [https://github.com/AntonStoeckl/go-iddd](https://github.com/AntonStoeckl/go-iddd)
+- [https://github.com/MaibornWolff/aggregate-implementation-patterns-java](https://github.com/MaibornWolff/aggregate-implementation-patterns-java)
