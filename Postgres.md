@@ -2,7 +2,7 @@
 - [https://github.com/henvic/pgxtutorial](https://github.com/henvic/pgxtutorial)
 - [https://github.com/Masterminds/squirrel](https://github.com/Masterminds/squirrel)
 - [Aiven for PostgreSQL® for your Go application](https://aiven.io/blog/aiven-for-postgresql-for-your-go-application)
-- [github.com/uptrace/bun](github.com/uptrace/bun)
+- [github.com/uptrace/bun](https://github.com/uptrace/bun)
 - [https://github.com/rafael-piovesan/go-rocket-ride](https://github.com/rafael-piovesan/go-rocket-ride)
 - [Go (Golang): Clean Architecture & Repositories vs Transactions](https://medium.com/@rubens.piovesan/go-golang-clean-architecture-repositories-vs-transactions-9b3b7c953463)
 - [Go (Golang): Unit of Work and Generics](https://blog.devgenius.io/go-golang-unit-of-work-and-generics-5e9fb00ec996)
