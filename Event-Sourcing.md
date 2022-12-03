@@ -1,3 +1,4 @@
 - [Live Projections for Read Models with Event Sourcing and CQRS](https://medium.com/@TonyBologni/live-projections-for-read-models-with-event-sourcing-and-cqrs-42dd18b19fd0)
 - [Event Sourcing explained](https://itnext.io/event-sourcing-explained-b19ccaa93ae4)
 - [EventStore/training-advanced-go](https://github.com/EventStore/training-advanced-go) 
+- [AntonStoeckl/go-iddd](https://github.com/AntonStoeckl/go-iddd)
