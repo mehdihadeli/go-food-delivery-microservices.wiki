@@ -1,3 +1,5 @@
+- [go-swagger/go-swagger](https://github.com/go-swagger/go-swagger) 
+- [swaggo/swag](https://github.com/swaggo/swag) 
 - [https://github.com/pangpanglabs/echoswagger](https://github.com/pangpanglabs/echoswagger)
 - [Tools for implementing a Golang API server with auto-generated code and documentation, grpc-gateway — protobuf, gRPC, API, WebSocket](https://levelup.gitconnected.com/tools-for-implementing-a-golang-api-server-with-auto-generated-code-and-documentation-694262e3866c)
 - [Create Golang API documentation with SwaggerUI](https://www.ribice.ba/swagger-golang/)
