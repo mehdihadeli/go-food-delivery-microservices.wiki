@@ -1,2 +1,3 @@
 - [Quick start gRPC in Go](https://grpc.io/docs/languages/go/quickstart/)
 - [Protocol Buffers and GRPC in Go](https://dev.to/karankumarshreds/protocol-buffers-and-grpc-in-go-3eil)
+- [grpc-ecosystem/grpc-gateway](https://github.com/grpc-ecosystem/grpc-gateway) - gRPC to JSON proxy generator following the gRPC HTTP spec
