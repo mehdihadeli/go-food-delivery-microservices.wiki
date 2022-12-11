@@ -1,0 +1,8 @@
+- [open-telemetry/opentelemetry-go](https://github.com/open-telemetry/opentelemetry-go) - OpenTelemetry Go API and SDK
+- [open-telemetry/opentelemetry-go-contrib](https://github.com/open-telemetry/opentelemetry-go-contrib) - Collection of extensions for OpenTelemetry-Go.
+- [XSAM/otelsql](https://github.com/XSAM/otelsql) - OpenTelemetry instrumentation for database/sql
+- [Observability with OpenTelemetry Part 1 - Introduction](https://trstringer.com/otel-part1-intro/)
+- [Observability with OpenTelemetry Part 2 - Instrumentation](https://trstringer.com/otel-part2-instrumentation/)
+- [Observability with OpenTelemetry Part 3 - SDK and Exporting](https://trstringer.com/otel-part3-export/)
+- [Observability with OpenTelemetry Part 4 - Collector](https://trstringer.com/otel-part4-collector/)
+- [Observability with OpenTelemetry Part 5 - Propagation and Baggage](https://trstringer.com/otel-part5-propagation/)
