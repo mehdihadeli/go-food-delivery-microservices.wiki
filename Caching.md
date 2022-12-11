@@ -1,1 +1,2 @@
 - [jellydator/ttlcache](https://github.com/jellydator/ttlcache) - An in-memory cache with item expiration and generics
+- [https://github.com/go-redis/redis](https://github.com/go-redis/redis)
