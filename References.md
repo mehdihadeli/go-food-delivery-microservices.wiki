@@ -35,3 +35,4 @@
 - [AntonStoeckl/go-iddd](https://github.com/AntonStoeckl/go-iddd) - ⭐⭐
 - [nicholasjackson/building-microservices-youtube](https://github.com/nicholasjackson/building-microservices-youtube) - ⭐⭐
 - [https://github.com/jxlwqq/blog-microservices](https://github.com/jxlwqq/blog-microservices) ⭐
+- [https://github.com/allaboutapps/go-starter](https://github.com/allaboutapps/go-starter) ⭐⭐
