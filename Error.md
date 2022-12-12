@@ -1,0 +1,2 @@
+- [https://github.com/juju/errors](https://github.com/juju/errors)
+- [https://github.com/emperror/errors](https://github.com/emperror/errors)
