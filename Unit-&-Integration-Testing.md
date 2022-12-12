@@ -7,3 +7,4 @@
 - [https://github.com/smartystreets/goconvey](https://github.com/smartystreets/goconvey)
 - [https://github.com/steinfletcher/apitest](https://github.com/steinfletcher/apitest)
 - [https://github.com/alicebob/miniredis/](https://github.com/alicebob/miniredis/)
+- [https://github.com/allaboutapps/integresql](https://github.com/allaboutapps/integresql)
