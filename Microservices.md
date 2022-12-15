@@ -1,3 +1,4 @@
 - [https://github.com/jxlwqq/blog-microservices](https://github.com/jxlwqq/blog-microservices)
 - [https://github.com/go-kratos/kratos-layout](https://github.com/go-kratos/kratos-layout)
 - [https://github.com/jfeng45/servicetmpl](https://github.com/jfeng45/servicetmpl)
+- [Go Microservice with Clean Architecture: Application Layout](https://medium.com/@jfeng45/go-micro-service-with-clean-architecture-application-layout-e6216dbb835a)
