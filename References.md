@@ -36,3 +36,4 @@
 - [nicholasjackson/building-microservices-youtube](https://github.com/nicholasjackson/building-microservices-youtube) - ⭐⭐
 - [https://github.com/jxlwqq/blog-microservices](https://github.com/jxlwqq/blog-microservices) ⭐
 - [https://github.com/allaboutapps/go-starter](https://github.com/allaboutapps/go-starter) ⭐⭐
+- [https://github.com/percybolmer/ddd-go](https://github.com/percybolmer/ddd-go)  ⭐⭐⭐
