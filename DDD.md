@@ -15,4 +15,4 @@
 - [https://github.com/klimisa/aggregate-implementation-patterns-csharp](https://github.com/klimisa/aggregate-implementation-patterns-csharp)
 - [vaadin - ddd-part-1-strategic-domain-driven-design](https://vaadin.com/blog/ddd-part-1-strategic-domain-driven-design)
 - [https://github.com/ThreeDotsLabs/wild-workouts-go-ddd-example](https://github.com/ThreeDotsLabs/wild-workouts-go-ddd-example/)
-- [https://github.com/percybolmer/ddd-go](https://github.com/percybolmer/ddd-go)
+- [https://github.com/percybolmer/ddd-go](https://github.com/percybolmer/ddd-go) ⭐⭐⭐
