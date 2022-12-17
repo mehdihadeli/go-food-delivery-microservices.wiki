@@ -7,6 +7,7 @@
 - [Implementing Domain-Driven Design and Hexagonal Architecture with Go (1)](https://medium.com/@TonyBologni/implementing-domain-driven-design-and-hexagonal-architecture-with-go-1-292938c0a4d4)
 - [Implementing Domain-Driven Design and Hexagonal Architecture with Go (2)](https://medium.com/@TonyBologni/implementing-domain-driven-design-and-hexagonal-architecture-with-go-2-efd432505554)
 - [Introduction to DDD Lite: When microservices in Go are not enough](https://threedots.tech/post/ddd-lite-in-go-introduction/)
+- [How to Structure DDD in Golang](https://programmingpercy.tech/blog/how-to-structure-ddd-in-go/)
 - [eyazici90/go-ddd](https://github.com/eyazici90/go-ddd)
 - [vardius/go-api-boilerplate](https://github.com/vardius/go-api-boilerplate)
 - [CodelyTV/go-hexagonal_http_api-course](https://github.com/CodelyTV/go-hexagonal_http_api-course)
