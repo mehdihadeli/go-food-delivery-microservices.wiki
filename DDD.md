@@ -17,3 +17,5 @@
 - [vaadin - ddd-part-1-strategic-domain-driven-design](https://vaadin.com/blog/ddd-part-1-strategic-domain-driven-design)
 - [https://github.com/ThreeDotsLabs/wild-workouts-go-ddd-example](https://github.com/ThreeDotsLabs/wild-workouts-go-ddd-example/)
 - [https://github.com/percybolmer/ddd-go](https://github.com/percybolmer/ddd-go) ⭐⭐⭐
+- [How To Structure Domain Driven Design (DDD) In Go](https://www.youtube.com/watch?v=jJHhXaWwM7Y)
+- [How To Implement Domain-Driven Design (DDD) in Go](https://www.youtube.com/watch?v=6zuJXIbOyhs)
