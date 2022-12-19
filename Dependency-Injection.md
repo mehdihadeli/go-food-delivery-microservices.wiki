@@ -15,3 +15,4 @@
 - [https://github.com/dipeshdulal/clean-gin](https://github.com/dipeshdulal/clean-gin)
 - [https://github.com/rafael-piovesan/go-rocket-ride](https://github.com/rafael-piovesan/go-rocket-ride)
 - [https://github.com/wesionaryTEAM/go_clean_architecture](https://github.com/wesionaryTEAM/go_clean_architecture)
+- [Dependency Injection in Go - Rafael Vargas](https://medium.com/avenue-tech/dependency-injection-in-go-35293ef7b6)
