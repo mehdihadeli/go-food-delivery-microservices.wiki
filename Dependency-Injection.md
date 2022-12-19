@@ -12,3 +12,4 @@
 - [https://github.com/goioc/di](https://github.com/goioc/di)
 - [Go Microservice with Clean Architecture: Dependency Injection](https://medium.com/@jfeng45/go-microservice-with-clean-architecture-dependency-injection-82cbd3ecb9f3)
 - [https://github.com/RealLiuSha/echo-admin](https://github.com/RealLiuSha/echo-admin)
+- [https://github.com/dipeshdulal/clean-gin](https://github.com/dipeshdulal/clean-gin)
