@@ -11,3 +11,4 @@
 - [https://github.com/rafael-piovesan/go-rocket-ride](https://github.com/rafael-piovesan/go-rocket-ride/blob/50476d0f2c0e5d91d87d3a9134ce9ad532c3b01e/cmd/api/main.go)
 - [https://github.com/goioc/di](https://github.com/goioc/di)
 - [Go Microservice with Clean Architecture: Dependency Injection](https://medium.com/@jfeng45/go-microservice-with-clean-architecture-dependency-injection-82cbd3ecb9f3)
+- [https://github.com/RealLiuSha/echo-admin](https://github.com/RealLiuSha/echo-admin)
