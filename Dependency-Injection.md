@@ -3,6 +3,7 @@
 - [https://github.com/google/wire](https://github.com/google/wire)
 - [https://github.com/samber/do](https://github.com/samber/do)
 - [https://github.com/batazor/microservice-template](https://github.com/batazor/microservice-template-ddd/blob/8a52d67a3361d5e59d09fc2928744d00bf9cf09e/internal/di/book.go#L30)
+- [Dependency Injection with Go Fx](https://articles.wesionary.team/dependency-injection-with-go-fx-b698a6585cf0)
 - [https://github.com/AkbaraliShaikh/denti](https://github.com/AkbaraliShaikh/denti)
 - [Go Dependency Injection with Wire](https://blog.drewolson.org/go-dependency-injection-with-wire)
 -  [Go dependency injection with Wire](https://blog.logrocket.com/go-dependency-injection-wire/)
