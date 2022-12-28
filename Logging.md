@@ -1,2 +1,4 @@
+- [https://pkg.go.dev/golang.org/x/exp/slog](https://pkg.go.dev/golang.org/x/exp/slog)
 - [https://github.com/coder/slog](https://github.com/coder/slog)
+- [https://github.com/chanchal1987/zaphandler](https://github.com/chanchal1987/zaphandler)
 - [Logging in Go with slog](https://thedevelopercafe.com/articles/logging-in-go-with-slog-a7bb489755c2)
