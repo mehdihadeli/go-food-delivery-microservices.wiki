@@ -3,3 +3,4 @@
 - [https://github.com/Southclaws/fault](https://github.com/Southclaws/fault)
 - [Structured errors in Go](https://www.southcla.ws/go-structured-errors/)
 - [Wrapping errors in Go: A new approach](https://www.southcla.ws/go-error-wrapping/)
+- [ADVANCED GO ERROR HANDLING MADE SIMPLE](https://blog.lobocv.com/posts/richer_golang_errors/)
