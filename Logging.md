@@ -1,0 +1,2 @@
+- [https://github.com/coder/slog](https://github.com/coder/slog)
+- [Logging in Go with slog](https://thedevelopercafe.com/articles/logging-in-go-with-slog-a7bb489755c2)
