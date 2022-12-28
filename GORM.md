@@ -1,4 +1,5 @@
 - [Connecting to PostgreSQL using GORM](https://dev.to/karanpratapsingh/connecting-to-postgresql-using-gorm-24fj)
 - [Golang Database Library and ORM Example - Introduction](https://www.gmhafiz.com/blog/golang-database-library-orm-example-intro/)
 - [Golang Database Library Orm Example - Create](https://www.gmhafiz.com/blog/golang-database-library-orm-example-create/)
+- [Golang Database Library Orm Example - List](https://www.gmhafiz.com/blog/golang-database-library-orm-example-list/)
 - [https://github.com/gmhafiz/golang-database-library-orm-example](https://github.com/gmhafiz/golang-database-library-orm-example)
