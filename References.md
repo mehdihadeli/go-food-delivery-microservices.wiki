@@ -30,10 +30,11 @@
 - [RealLiuSha/echo-admin](https://github.com/RealLiuSha/echo-admin) - ⭐⭐
 - [EventStore/training-advanced-go](https://github.com/EventStore/training-advanced-go) - ⭐⭐
 - [MaksimDzhangirov/practicalDDD](https://github.com/MaksimDzhangirov/practicalDDD) - ⭐⭐⭐
-- [thangchung/go-coffeeshop](https://github.com/thangchung/go-coffeeshop) - ⭐
+- [thangchung/go-coffeeshop](https://github.com/thangchung/go-coffeeshop) - ⭐⭐
 - [CodelyTV/go-hexagonal_http_api-course](https://github.com/CodelyTV/go-hexagonal_http_api-course) - ⭐⭐
 - [AntonStoeckl/go-iddd](https://github.com/AntonStoeckl/go-iddd) - ⭐⭐
 - [nicholasjackson/building-microservices-youtube](https://github.com/nicholasjackson/building-microservices-youtube) - ⭐⭐
 - [https://github.com/jxlwqq/blog-microservices](https://github.com/jxlwqq/blog-microservices) ⭐
 - [https://github.com/allaboutapps/go-starter](https://github.com/allaboutapps/go-starter) ⭐⭐
 - [https://github.com/percybolmer/ddd-go](https://github.com/percybolmer/ddd-go)  ⭐⭐⭐
+- [https://github.com/gmhafiz/go8](https://github.com/gmhafiz/go8) ⭐⭐
