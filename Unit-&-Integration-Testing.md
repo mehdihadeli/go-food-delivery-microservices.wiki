@@ -8,3 +8,4 @@
 - [https://github.com/steinfletcher/apitest](https://github.com/steinfletcher/apitest)
 - [https://github.com/alicebob/miniredis/](https://github.com/alicebob/miniredis/)
 - [https://github.com/allaboutapps/integresql](https://github.com/allaboutapps/integresql)
+- [https://github.com/gmhafiz/go8](https://github.com/gmhafiz/go8)
