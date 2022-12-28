@@ -1,2 +1,3 @@
 - [https://taskfile.dev](https://taskfile.dev/)
 - [https://github.com/gmhafiz/go8](https://github.com/gmhafiz/go8)
+- [https://github.com/rafael-piovesan/go-rocket-ride](https://github.com/rafael-piovesan/go-rocket-ride)
