@@ -13,3 +13,4 @@
 - [Golang Database Library Orm Example - List](https://www.gmhafiz.com/blog/golang-database-library-orm-example-list/)
 - [Golang Database Library Orm Example - Where IN](https://www.gmhafiz.com/blog/golang-database-library-orm-example-where-in/)
 - [https://github.com/gmhafiz/golang-database-library-orm-example](https://github.com/gmhafiz/golang-database-library-orm-example)
+- [https://github.com/gmhafiz/go8](https://github.com/gmhafiz/go8)
