@@ -1,2 +1,5 @@
 - [https://github.com/juju/errors](https://github.com/juju/errors)
 - [https://github.com/emperror/errors](https://github.com/emperror/errors)
+- [https://github.com/Southclaws/fault](https://github.com/Southclaws/fault)
+- [Structured errors in Go](https://www.southcla.ws/go-structured-errors/)
+- [Wrapping errors in Go: A new approach](https://www.southcla.ws/go-error-wrapping/)
