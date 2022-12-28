@@ -8,3 +8,5 @@
 - [MICROSERVICES IN GO: ACCESSING POSTGRESQL (PART 1) - PLAIN SQL](https://mariocarrion.com/2021/02/05/tips-building-microservices-in-go-golang-databases-postgresql-part1.html)
 - [MICROSERVICES IN GO: ACCESSING POSTGRESQL (PART 3) - STATEMENTS BUILDER AND CODE GENERATORS](https://mariocarrion.com/2021/02/23/tips-building-microservices-in-go-golang-databases-postgresql-sqlc-squirrel.html)
 - [MICROSERVICES IN GO: ACCESSING POSTGRESQL (PART 4) - PUTTING IT ALL TOGETHER](https://mariocarrion.com/2021/03/02/tips-building-microservices-in-go-golang-databases-postgresql-conclusion.html)
+- [Golang Database Library and ORM Example - Introduction](https://www.gmhafiz.com/blog/golang-database-library-orm-example-intro/)
+- [https://github.com/gmhafiz/golang-database-library-orm-example](https://github.com/gmhafiz/golang-database-library-orm-example)
