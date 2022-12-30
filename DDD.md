@@ -20,3 +20,5 @@
 - [https://github.com/thangchung/go-coffeeshop](https://github.com/thangchung/go-coffeeshop)
 - [How To Structure Domain Driven Design (DDD) In Go](https://www.youtube.com/watch?v=jJHhXaWwM7Y)
 - [How To Implement Domain-Driven Design (DDD) in Go](https://www.youtube.com/watch?v=6zuJXIbOyhs)
+- [Go With The Domain - Building Modern Business Software in Go](https://threedots.tech/go-with-the-domain/)
+- [Domain-Driven Design with Golang](https://www.packtpub.com/product/domain-driven-design-with-golang/9781804613450)
