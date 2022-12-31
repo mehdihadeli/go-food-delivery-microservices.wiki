@@ -1,0 +1,1 @@
+- [https://staticcheck.io](https://staticcheck.io/)
