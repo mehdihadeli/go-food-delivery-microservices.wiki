@@ -1,1 +1,2 @@
 - [https://staticcheck.io](https://staticcheck.io/)
+- [https://github.com/dominikh/go-tools](https://github.com/dominikh/go-tools)
