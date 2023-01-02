@@ -1,4 +1,5 @@
-- [https://staticcheck.io](https://staticcheck.io/)
+- [https://github.com/dominikh/go-tools](https://github.com/dominikh/go-tools) Staticcheck - The advanced Go linter
+- [https://github.com/xxpxxxxp/intellij-plugin-golangci-lint](https://github.com/xxpxxxxp/intellij-plugin-golangci-lint)
 - [https://github.com/dominikh/go-tools](https://github.com/dominikh/go-tools)
 - [https://github.com/mvdan/gofumpt](https://github.com/mvdan/gofumpt#goland)
 - [https://github.com/segmentio/golines](https://github.com/segmentio/golines)
