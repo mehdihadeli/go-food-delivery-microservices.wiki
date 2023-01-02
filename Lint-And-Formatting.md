@@ -3,4 +3,4 @@
 - [https://github.com/dominikh/go-tools](https://github.com/dominikh/go-tools)
 - [https://github.com/mvdan/gofumpt](https://github.com/mvdan/gofumpt#goland)
 - [https://github.com/segmentio/golines](https://github.com/segmentio/golines)
-- [https://golangci-lint.run](https://golangci-lint.run/usage/integrations/#goland)
+- [Intgolangci-lint for Goland](https://golangci-lint.run/usage/integrations/#goland)
