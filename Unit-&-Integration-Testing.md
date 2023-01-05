@@ -9,3 +9,4 @@
 - [https://github.com/alicebob/miniredis/](https://github.com/alicebob/miniredis/)
 - [https://github.com/allaboutapps/integresql](https://github.com/allaboutapps/integresql)
 - [https://github.com/gmhafiz/go8](https://github.com/gmhafiz/go8)
+- [https://github.com/wesionaryTEAM/go_clean_architecture](https://github.com/wesionaryTEAM/go_clean_architecture)
