@@ -1,5 +1,6 @@
 - [golang-standards/project-layout](https://github.com/golang-standards/project-layout)
-- [https://github.com/jfeng45/servicetmpl](https://github.com/jfeng45/servicetmpl)
+- [jfeng45/servicetmpl](https://github.com/jfeng45/servicetmpl)
+- [evrone/go-clean-template](https://github.com/evrone/go-clean-template)
 - [Go Microservice with Clean Architecture: Application Layout](https://medium.com/@jfeng45/go-micro-service-with-clean-architecture-application-layout-e6216dbb835a)
 - [Structuring Applications in Go](https://medium.com/@benbjohnson/structuring-applications-in-go-3b04be4ff091)
 - [Standard Package Layout](https://medium.com/@benbjohnson/standard-package-layout-7cdbc8391fc1)
