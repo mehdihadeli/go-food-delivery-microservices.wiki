@@ -1,7 +1,7 @@
 - [enocom/gopher-reading-list](https://github.com/enocom/gopher-reading-list)
 - [bxcodec/go-clean-arch](https://github.com/bxcodec/go-clean-arch)
 - [Creatly/creatly-backend](https://github.com/Creatly/creatly-backend)
-- [evrone/go-clean-template](https://github.com/evrone/go-clean-template)
+- [evrone/go-clean-template](https://github.com/evrone/go-clean-template) ⭐⭐⭐
 - [ThreeDotsLabs/wild-workouts-go-ddd-example](https://github.com/ThreeDotsLabs/wild-workouts-go-ddd-example) ⭐⭐
 - [eyazici90/go-ddd](https://github.com/eyazici90/go-ddd) - ⭐⭐
 - [AleksK1NG/Go-Clean-Architecture-REST-API](https://github.com/AleksK1NG/Go-Clean-Architecture-REST-API)
