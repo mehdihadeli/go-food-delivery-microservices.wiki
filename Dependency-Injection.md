@@ -17,3 +17,5 @@
 - [https://github.com/wesionaryTEAM/go_clean_architecture](https://github.com/wesionaryTEAM/go_clean_architecture)
 - [Dependency Injection in Go - Rafael Vargas](https://medium.com/avenue-tech/dependency-injection-in-go-35293ef7b6)
 - [https://github.com/xmlking/micro-starter-kit](https://github.com/xmlking/micro-starter-kit/blob/develop/service/recorder/registry/container.go)
+- [Dependency Injection in Go using Fx](https://pmihaylov.com/dependency-injection-go-fx/)
+- [Managing Shared Components in Go Microservices with Fx](https://pmihaylov.com/shared-components-go-microservices/)
