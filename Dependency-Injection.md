@@ -19,3 +19,4 @@
 - [https://github.com/xmlking/micro-starter-kit](https://github.com/xmlking/micro-starter-kit/blob/develop/service/recorder/registry/container.go)
 - [Dependency Injection in Go using Fx](https://pmihaylov.com/dependency-injection-go-fx/)
 - [Managing Shared Components in Go Microservices with Fx](https://pmihaylov.com/shared-components-go-microservices/)
+- [Create Minimal App with Fx](https://uber-go.github.io/fx/get-started/minimal.html)
