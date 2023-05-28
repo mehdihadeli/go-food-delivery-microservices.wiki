@@ -14,6 +14,5 @@
 - [Go Microservice with Clean Architecture: Dependency Injection](https://medium.com/@jfeng45/go-microservice-with-clean-architecture-dependency-injection-82cbd3ecb9f3)
 - [https://github.com/RealLiuSha/echo-admin](https://github.com/RealLiuSha/echo-admin)
 - [https://github.com/dipeshdulal/clean-gin](https://github.com/dipeshdulal/clean-gin)
-- [https://github.com/rafael-piovesan/go-rocket-ride](https://github.com/rafael-piovesan/go-rocket-ride)
 - [https://github.com/wesionaryTEAM/go_clean_architecture](https://github.com/wesionaryTEAM/go_clean_architecture)
 - [Dependency Injection in Go - Rafael Vargas](https://medium.com/avenue-tech/dependency-injection-in-go-35293ef7b6)
