@@ -7,7 +7,7 @@
 - [Dependency injection in GO](https://golangforall.com/en/post/dependency-injection.html)
 - [Go Microservice with Clean Architecture: Dependency Injection](https://medium.com/@jfeng45/go-microservice-with-clean-architecture-dependency-injection-82cbd3ecb9f3)
 - [Dependency Injection in Go - Rafael Vargas](https://medium.com/avenue-tech/dependency-injection-in-go-35293ef7b6)
-- [Create Minimal App with Fx](https://uber-go.github.io/fx/get-started/minimal.html)
+- [Create Minimal App with Fx](https://uber-go.github.io/fx/get-started/minimal.html) ⭐ 
 - [Dependency Injection in Go using Fx](https://pmihaylov.com/dependency-injection-go-fx/) ⭐ 
 - [Managing Shared Components in Go Microservices with Fx](https://pmihaylov.com/shared-components-go-microservices/) ⭐ 
 
