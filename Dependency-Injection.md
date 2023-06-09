@@ -4,7 +4,7 @@
 - [Go Dependency Injection with Wire](https://blog.drewolson.org/go-dependency-injection-with-wire)
 - [Go dependency injection with Wire](https://blog.logrocket.com/go-dependency-injection-wire/)
 - [Mastering Wire](https://itnext.io/mastering-wire-f1226717bbac)
-- [Dependency injection in GO](https://golangforall.com/en/post/dependency-injection.html)
+- [Dependency injection in GO](https://golangforall.com/en/post/dependency-injection.html) ⭐
 - [Go Microservice with Clean Architecture: Dependency Injection](https://medium.com/@jfeng45/go-microservice-with-clean-architecture-dependency-injection-82cbd3ecb9f3)
 - [Dependency Injection in Go - Rafael Vargas](https://medium.com/avenue-tech/dependency-injection-in-go-35293ef7b6)
 - [Create Minimal App with Fx](https://uber-go.github.io/fx/get-started/minimal.html) ⭐ 
