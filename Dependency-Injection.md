@@ -13,6 +13,7 @@
 - [What is a Dependency Injection Container and why use one](https://www.sarulabs.com/post/2/2018-06-12/what-is-a-dependency-injection-container-and-why-use-one.html)
 - [How to write a REST API in Go with DI](https://www.sarulabs.com/post/3/2018-08-02/how-to-write-a-rest-api-in-go-with-di.html)
 - [Dependency Injection in Go](https://blog.drewolson.org/dependency-injection-in-go) ⭐
+- [Golang Dependency Injection Using Wire](https://clavinjune.dev/en/blogs/golang-dependency-injection-using-wire/) ⭐
 
 # Samples
 - [https://github.com/uber-go/dig](https://github.com/uber-go/dig)
