@@ -1,6 +1,5 @@
 # Articles
 - [Dependency Injection with Go Fx](https://articles.wesionary.team/dependency-injection-with-go-fx-b698a6585cf0)
-- [https://github.com/AkbaraliShaikh/denti](https://github.com/AkbaraliShaikh/denti)
 - [Go Dependency Injection with Wire](https://blog.drewolson.org/go-dependency-injection-with-wire)
 - [Go dependency injection with Wire](https://blog.logrocket.com/go-dependency-injection-wire/)
 - [Mastering Wire](https://itnext.io/mastering-wire-f1226717bbac)
@@ -16,11 +15,13 @@
 - [Golang Dependency Injection Using Wire](https://clavinjune.dev/en/blogs/golang-dependency-injection-using-wire/) ⭐
 
 # Samples
+
 - [https://github.com/uber-go/dig](https://github.com/uber-go/dig)
 - [https://github.com/uber-go/fx](https://github.com/uber-go/fx)
 - [https://github.com/google/wire](https://github.com/google/wire)
 - [https://github.com/samber/do](https://github.com/samber/do)
 - [https://github.com/batazor/microservice-template](https://github.com/batazor/microservice-template-ddd/blob/8a52d67a3361d5e59d09fc2928744d00bf9cf09e/internal/di/book.go#L30)
+- [https://github.com/AkbaraliShaikh/denti](https://github.com/AkbaraliShaikh/denti)
 - [https://github.com/RealLiuSha/echo-admin](https://github.com/RealLiuSha/echo-admin)
 - [https://github.com/dipeshdulal/clean-gin](https://github.com/dipeshdulal/clean-gin)
 - [https://github.com/wesionaryTEAM/go_clean_architecture](https://github.com/wesionaryTEAM/go_clean_architecture)
