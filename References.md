@@ -34,7 +34,8 @@
 - [CodelyTV/go-hexagonal_http_api-course](https://github.com/CodelyTV/go-hexagonal_http_api-course) - ⭐⭐
 - [AntonStoeckl/go-iddd](https://github.com/AntonStoeckl/go-iddd) - ⭐⭐
 - [nicholasjackson/building-microservices-youtube](https://github.com/nicholasjackson/building-microservices-youtube) - ⭐⭐
-- [https://github.com/jxlwqq/blog-microservices](https://github.com/jxlwqq/blog-microservices) ⭐
-- [https://github.com/allaboutapps/go-starter](https://github.com/allaboutapps/go-starter) ⭐⭐
-- [https://github.com/percybolmer/ddd-go](https://github.com/percybolmer/ddd-go)  ⭐⭐⭐
-- [https://github.com/gmhafiz/go8](https://github.com/gmhafiz/go8) ⭐⭐
+- [jxlwqq/blog-microservices](https://github.com/jxlwqq/blog-microservices) ⭐
+- [allaboutapps/go-starter](https://github.com/allaboutapps/go-starter) ⭐⭐
+- [percybolmer/ddd-go](https://github.com/percybolmer/ddd-go)  ⭐⭐⭐
+- [gmhafiz/go8](https://github.com/gmhafiz/go8) ⭐⭐
+- [amitshekhariitbhu/go-backend-clean-architecture](https://github.com/amitshekhariitbhu/go-backend-clean-architecture) ⭐
