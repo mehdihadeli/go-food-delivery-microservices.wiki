@@ -1,3 +1,7 @@
+# Articles
+- [Setting up VS Code for Golang (2021)](https://medium.com/@rubens.piovesan/setting-up-vs-code-for-golang-2021-4cb6ebdd557c)
+
+# Samples
 - [https://github.com/dominikh/go-tools](https://github.com/dominikh/go-tools) Staticcheck - The advanced Go linter
 - [https://github.com/xxpxxxxp/intellij-plugin-golangci-lint](https://github.com/xxpxxxxp/intellij-plugin-golangci-lint)
 - [https://github.com/dominikh/go-tools](https://github.com/dominikh/go-tools)
