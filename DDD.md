@@ -22,3 +22,4 @@
 - [How To Implement Domain-Driven Design (DDD) in Go](https://www.youtube.com/watch?v=6zuJXIbOyhs)
 - [Go With The Domain - Building Modern Business Software in Go](https://threedots.tech/go-with-the-domain/)
 - [Domain-Driven Design with Golang](https://www.packtpub.com/product/domain-driven-design-with-golang/9781804613450)
+- [gohiei/go-ddd-demo](https://github.com/gohiei/go-ddd-demo)
