@@ -39,4 +39,5 @@
 - [percybolmer/ddd-go](https://github.com/percybolmer/ddd-go)  ⭐⭐⭐
 - [gmhafiz/go8](https://github.com/gmhafiz/go8) ⭐⭐
 - [amitshekhariitbhu/go-backend-clean-architecture](https://github.com/amitshekhariitbhu/go-backend-clean-architecture) ⭐
-- [nikhilnarayanan623/ecommerce-gin-clean-arch](https://github.com/nikhilnarayanan623/ecommerce-gin-clean-arch) ⭐⭐
+- [nikhilnarayanan623/ecommerce-gin-clean-arch](https://github.com/nikhilnarayanan623/ecommerce-gin-clean-arch) ⭐⭐⭐
+- [go-micro/demo](https://github.com/go-micro/demo) ⭐⭐
