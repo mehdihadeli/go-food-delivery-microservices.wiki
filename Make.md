@@ -1,0 +1,3 @@
+- [rafael-piovesan/go-rocket-ride/blob/main/taskfile.yml](https://github.com/rafael-piovesan/go-rocket-ride/blob/main/taskfile.yml)
+- [xmlking/micro-starter-kit/blob/develop/Makefile](https://github.com/xmlking/micro-starter-kit/blob/develop/Makefile)
+- [ThreeDotsLabs/wild-workouts-go-ddd-example/blob/master/Makefile](https://github.com/ThreeDotsLabs/wild-workouts-go-ddd-example/blob/master/Makefile)
