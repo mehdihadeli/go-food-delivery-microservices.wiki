@@ -4,7 +4,8 @@
 - [A Complete Guide to Linting Go Programs](https://freshman.tech/linting-golang/)
 - [Sort Go Imports](https://blog.devgenius.io/sort-go-imports-acb76224dfa7)
 
-# Samples
+# Libraries
+- [https://github.com/golangci/golangci-lint](https://github.com/golangci/golangci-lint)
 - [https://github.com/dominikh/go-tools](https://github.com/dominikh/go-tools) Staticcheck - The advanced Go linter
 - [https://github.com/xxpxxxxp/intellij-plugin-golangci-lint](https://github.com/xxpxxxxp/intellij-plugin-golangci-lint)
 - [https://github.com/mvdan/gofumpt](https://github.com/mvdan/gofumpt#goland)
