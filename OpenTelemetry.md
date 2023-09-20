@@ -1,5 +1,6 @@
 # Articles
 - [Get up and running with Jaeger in your local environment](https://www.jaegertracing.io/docs/1.49/getting-started/)
+- [Exporters](https://opentelemetry.io/docs/instrumentation/go/exporters/)
 
 # Samples
 - [open-telemetry/opentelemetry-go](https://github.com/open-telemetry/opentelemetry-go) - OpenTelemetry Go API and SDK
