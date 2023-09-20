@@ -1,4 +1,5 @@
 # Articles
+- [Jaeger OpenTelemetry Protocol - OTLP](https://www.jaegertracing.io/docs/1.38/apis/#opentelemetry-protocol-stable)
 - [Get up and running with Jaeger in your local environment](https://www.jaegertracing.io/docs/1.49/getting-started/)
 - [Exporters](https://opentelemetry.io/docs/instrumentation/go/exporters/)
 - [OTLP Specification 1.0.0](https://opentelemetry.io/docs/specs/otlp/)
