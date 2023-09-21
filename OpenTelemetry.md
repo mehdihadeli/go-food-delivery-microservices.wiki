@@ -5,6 +5,7 @@
 - [Exporters](https://opentelemetry.io/docs/instrumentation/go/exporters/)
 - [OTLP Specification 1.0.0](https://opentelemetry.io/docs/specs/otlp/)
 - [Supporting Jaeger with native OTLP](https://deploy-preview-1892--opentelemetry.netlify.app/blog/2022/jaeger-native-otlp/)
+- [Introducing native support for OpenTelemetry in Jaeger](https://medium.com/jaegertracing/introducing-native-support-for-opentelemetry-in-jaeger-eb661be8183c)
 
 # Samples
 - [open-telemetry/opentelemetry-go](https://github.com/open-telemetry/opentelemetry-go) - OpenTelemetry Go API and SDK
