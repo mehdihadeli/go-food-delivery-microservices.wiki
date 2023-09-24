@@ -21,4 +21,4 @@
 - [Go - Step by step guide for implementing tracing on a microservices architecture (1/2)](https://devandchill.com/posts/2021/12/go-step-by-step-guide-for-implementing-tracing-on-a-microservices-architecture-1/2/)
 - [Go - Step by step guide for implementing tracing on a microservices architecture (2/2)](https://devandchill.com/posts/2021/12/go-step-by-step-guide-for-implementing-tracing-on-a-microservices-architecture-2/2/)
 - [riferrei/otel-with-golang](https://github.com/riferrei/otel-with-golang) ⭐
-- [worldline-go/telemetry_example](https://github.com/worldline-go/telemetry_example) ⭐ - tell library example repo
+- [worldline-go/telemetry_example](https://github.com/worldline-go/telemetry_example) ⭐ 
