@@ -23,3 +23,4 @@
 - [riferrei/otel-with-golang](https://github.com/riferrei/otel-with-golang) ⭐
 - [worldline-go/telemetry_example](https://github.com/worldline-go/telemetry_example) ⭐ 
 - [uptrace/uptrace-go/tree/master/example](https://github.com/uptrace/uptrace-go/tree/master/example) ⭐
+- [anilsenay/go-opentelemetry-examples](https://github.com/anilsenay/go-opentelemetry-examples) ⭐
