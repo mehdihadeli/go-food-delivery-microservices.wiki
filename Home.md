@@ -1,1 +1,1 @@
-store-microservices wiki!
+Go Microservices Sample wiki!
